@@ -33,7 +33,7 @@ Data, code and figures are in `data/`, `code/`, `figures/`; every number in the 
 
 ## Publication record
 
-- Author: ithiria894 ([GitHub](https://github.com/ithiria894), [Kaggle](https://www.kaggle.com/ithiria894), [X](https://x.com/ithiria894)); on Reddit as [u/Think-Investment-557](https://www.reddit.com/user/Think-Investment-557/) ([discussion on r/Anthropic](https://www.reddit.com/r/Anthropic/comments/1xxhq8d/)).
+- Author: ithiria894 ([GitHub](https://github.com/ithiria894), [Kaggle](https://www.kaggle.com/ithiria894), [X](https://x.com/ithiria894)).
 - GitHub: this repository; forecast commit dated 2026-11-16 12:01 UTC.
 - Zenodo DOI: [10.5281/zenodo.24280302](https://doi.org/10.5281/zenodo.24280302) (published 2026-11-16)
 - OSF registration: [osf.io/pbkf5](https://osf.io/pbkf5/) (registered 2026-11-16 12:14 UTC); project page [osf.io/3gp5r](https://osf.io/3gp5r/)
